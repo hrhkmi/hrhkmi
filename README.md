@@ -1,6 +1,6 @@
 # Hi, I'm Hairi Hakimi 👋
 
-Final-year **Diploma in Software Engineering** student at **German-Malaysian Institute (GMI)** (**CGPA: 3.70**) based in Bandar Baru Bangi, Selangor, Malaysia.
+Final-year **Diploma in Software Engineering** student at **German-Malaysian Institute (GMI)** based in Bandar Baru Bangi, Selangor, Malaysia.
 
 > **Internship Availability:** **11 Jan – 14 May 2027 (4 Months)**
 > Seeking a **Software Engineering / Full-Stack / Mobile / QA Internship** (open to Cyberjaya, Putrajaya, Kajang, Bangi, Bukit Jalil, Puchong, KL & Klang Valley).
